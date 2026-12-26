@@ -130,10 +130,10 @@ sprite "Player"
     run "assets/player_run.png"
 
   on core:start:
-    core:set_pos(0, 0)
+    ext.2d:set_pos(0, 0)
     core:forever:
-      if core:key_pressed("right"):
-        core:change_x(5)
+      if ext.input:key_pressed("right"):
+        ext.2d:change_x(5)
         nc:spawn_particles("dust")
 ```
 
